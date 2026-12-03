@@ -24,7 +24,7 @@ S3_INTEGRATOR_REVISION = 330
 S3_ACCESS_KEY = "penpot-test-access-key"
 S3_SECRET_KEY = "penpot-test-secret-key"  # nosec B105
 S3_PORT = 7480
-SELF_SIGNED_CERTIFICATES_REVISION = 264
+SELF_SIGNED_CERTIFICATES_REVISION = 727
 SMTP_INTEGRATOR_REVISION = 93
 TRAEFIK_PUBLIC_REVISION = 277
 HYDRA_REVISION = 416
@@ -225,7 +225,7 @@ def deployment_fixture(
     )
     juju.deploy(
         "self-signed-certificates",
-        channel="latest/stable",
+        channel="1/stable",
         revision=SELF_SIGNED_CERTIFICATES_REVISION,
         trust=True,
     )
