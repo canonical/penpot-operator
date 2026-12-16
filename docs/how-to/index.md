@@ -1,26 +1,21 @@
 # How-to guides
 
-The following guides cover key processes and common tasks for managing and using the Penpot charm.
+Run and maintain Penpot on Kubernetes with Juju. These tasks assume the charm is already deployed.
 
 ## Configure and integrate
 
-Once you've finished setting up the charm, now you can perform a number of actions with your deployment. These guides provide instructions on basic operations you can complete with the charm.
+Penpot stores design assets in S3-compatible object storage, sends email notifications through an SMTP server, and can delegate user authentication to an OpenID Connect provider. It can also send metrics, logs, and dashboards to the Canonical Observability Stack (COS).
 
 - [Configure S3](configure-s3.md)
 - [Configure SMTP](configure-smtp.md)
 - [Configure Single Sign-On (SSO)](configure-sso.md)
 - [Integrate with COS](integrate-with-cos.md)
+
+## Operate and develop
+
+Manage Penpot user accounts, keep the charm current with backups and upgrades, move from Redis to Valkey, and contribute improvements to the project.
+
 - [Manage Penpot users](manage-users.md)
-
-## Update and refresh
-
-The following guides provide instructions on upgrading your deployment, including backup and redeployment processes.
-
 - [Upgrade](upgrade.md)
 - [Migrate from Redis to Valkey](migrate-to-valkey.md)
-
-## Development
-
-These guides can help you with contributing to the project.
-
 - [Contribute](contribute.md)

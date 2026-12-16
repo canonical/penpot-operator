@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 Each revision is versioned by the date of the revision.
 
+## 2026-12-15
+
+### Changed
+
+- Docs: update the how-to landing page. It groups the guides into two sections and describes the purpose of each section.
+
 ## 2026-11-19
 
 ### Changed
